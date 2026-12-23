@@ -1,6 +1,6 @@
 # Fact sheet (excluded from DataHub sync)
 
-Run `python3 scripts/facts.py` to print these again. Retrieved 23 December 2026. London Heathrow 2019: 80,886,589 in Eurostat table avia_paoa (not in our files).
+Run `python3 scripts/facts.py` to print these again. Retrieved 23 December 2026. London Heathrow 2019: 80,886,588 in Eurostat table avia_paoa (not in our files).
 
 ```
 410 airports in 2025 | 36 country labels

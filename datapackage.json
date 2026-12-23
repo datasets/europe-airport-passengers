@@ -35,11 +35,16 @@
     "maxLagDays": 900,
     "gate": {
       "minRows": 300,
-      "maxKeyLoss": 60,
+      "key": "icao",
+      "maxKeyLoss": 0.15,
       "resources": {
         "passengers": {
           "minRows": 8521,
-          "maxKeyLoss": 20,
+          "key": [
+            "icao",
+            "year"
+          ],
+          "maxKeyLoss": 0.005,
           "dateField": "year"
         }
       }
