@@ -1,6 +1,6 @@
 # Fact sheet (excluded from DataHub sync)
 
-Run `python3 scripts/facts.py` to print these again. Retrieved 23 December 2026. London Heathrow 2019: 80,886,588 in Eurostat table avia_paoa (not in our files).
+Run `python3 scripts/facts.py` to print these again. Retrieved 23 December 2026. London Heathrow 2019: 80,886,588 in Eurostat table avia_paoa (not in our files). Sum of airports 2019 and 2025: Germany 249.8 m and 219.1 m (-12%), Poland +35%, Greece +29%, Portugal +22%, Spain +18%.
 
 ```
 410 airports in 2025 | 36 country labels

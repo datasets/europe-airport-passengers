@@ -1,7 +1,7 @@
 {
   "name": "europe-airport-passengers",
   "title": "Passengers at European Airports",
-  "description": "Passengers at about 400 airports in 35 European countries, each year since 2003. Málaga handled 36% more people in 2025 than in 2019, Frankfurt 10% fewer. UK airports are not included.",
+  "description": "Passengers at about 400 airports in 35 European countries, each year since 2003. Málaga handled 36% more passengers in 2025 than in 2019, Frankfurt 10% fewer. UK airports are not included.",
   "keywords": [
     "busiest airports in europe",
     "airport passengers",
@@ -39,7 +39,7 @@
       "maxKeyLoss": 0.15,
       "resources": {
         "passengers": {
-          "minRows": 8521,
+          "minRows": 8517,
           "key": [
             "icao",
             "year"
@@ -124,7 +124,7 @@
           {
             "name": "passengers_2019",
             "type": "integer",
-            "description": "Passengers carried: everyone who starts or ends a trip at the airport or changes planes there. In 2019, before the pandemic."
+            "description": "Passengers carried: everyone who starts or ends a trip at the airport or changes planes there. In 2019, before the pandemic. Blank where there is no figure, and for Berlin Brandenburg, which was the smaller Schönefeld airport then."
           },
           {
             "name": "latest_year",
@@ -261,7 +261,7 @@
             "as": "then"
           },
           {
-            "filter": "datum.then > 0 && datum.icao !== 'EDDB'"
+            "filter": "datum.then > 0"
           },
           {
             "window": [

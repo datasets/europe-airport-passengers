@@ -8,7 +8,7 @@ air = list(csv.DictReader(open(D / "airports.csv")))
 p = {(r["icao"], int(r["year"])): int(r["passengers"]) for r in csv.DictReader(open(D / "passengers.csv"))}
 print(len(air), "airports in", air[0]["latest_year"], "|", len({r["country"] for r in csv.DictReader(open(D / "passengers.csv"))}), "country labels")
 print("busiest", [(r["airport"], r["passengers_latest"]) for r in air[:20]])
-both = [r for r in air if r["passengers_2019"] and r["icao"] != "EDDB"][:30]
+both = [r for r in air if r["passengers_2019"]][:30]
 for r in sorted(both, key=lambda r: -float(r["change_percent"])):
     print(r["airport"], r["passengers_2019"], r["passengers_latest"], r["change_percent"])
 berlin = [sum(p.get((c, y), 0) for c in ("EDDB", "EDDT")) for y in (2019, int(air[0]["latest_year"]))]

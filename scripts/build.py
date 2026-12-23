@@ -10,9 +10,10 @@ COUNTRY = dict(BE="Belgium", BG="Bulgaria", CZ="Czechia", DK="Denmark", DE="Germ
                LI="Liechtenstein", BA="Bosnia and Herzegovina", ME="Montenegro", MK="North Macedonia", RS="Serbia", TR="Türkiye", AL="Albania", UA="Ukraine",
                MD="Moldova", GE="Georgia")
 # Old and new codes for the same airport.
-SAME = {"PT_LPFU": "PT_LPMA", "PT_LPPO": "PT_LPAZ", "SE_ESPC": "SE_ESNZ"}
-# Groups of airports and catch-all codes, which would count passengers twice or name no airport.
-DROP = {"FR_LF90", "FR_LF96"}
+SAME = {"DE_EDTK": "DE_EDSB", "PT_LPFU": "PT_LPMA", "PT_LPPO": "PT_LPAZ", "SE_ESPC": "SE_ESNZ"}
+# Groups of airports and catch-all codes, which would count passengers twice or name no airport. DE_EDOR is a gliding field listed with
+# 30,000 to 50,000 passengers a year in 2003 to 2005, so its code must be wrong.
+DROP = {"FR_LF90", "FR_LF96", "DE_EDOR"}
 CLOSED = {"DE_EDDT": ("Berlin Tegel Airport", "Berlin", "TXL"), "DE_EDDI": ("Berlin Tempelhof Airport", "Berlin", "THF"),
           "NO_ENNK": ("Narvik Airport, Framnes", "Narvik", "NVK"), "FR_LFSR": ("Reims – Champagne Airport", "Reims", "RHE"),
           "FR_LFBV": ("Brive–La Roche Airport", "Brive-la-Gaillarde", "BVE")}
@@ -28,7 +29,14 @@ SHORT = dict(LTFM="Istanbul", LTFJ="Istanbul Sabiha Gökçen", LFPG="Paris Charl
              LFSB="Basel-Mulhouse", EDDS="Stuttgart", LICJ="Palermo", LEIB="Ibiza", LYBE="Belgrade", GCRR="Lanzarote", LBSF="Sofia", BIKF="Reykjavík Keflavík",
              LIBD="Bari", LFBO="Toulouse", LFOB="Paris Beauvais", LPMA="Madeira", EPKT="Katowice", EPGD="Gdańsk", GCXO="Tenerife North", LGTS="Thessaloniki", LFBD="Bordeaux",
              LFRS="Nantes", ESGG="Gothenburg", EPWR="Wrocław", LDZA="Zagreb", LIRA="Rome Ciampino", EPPO="Poznań", LGKR="Corfu", LDSP="Split", LIPX="Verona",
-             EETN="Tallinn", LRCL="Cluj", LTFE="Bodrum", LIEE="Cagliari", LIEO="Olbia", ELLX="Luxembourg", EDDV="Hanover", EPMO="Warsaw Modlin", EDDT="Berlin Tegel", EDDI="Berlin Tempelhof")
+             EETN="Tallinn", LRCL="Cluj", LTFE="Bodrum", LIEE="Cagliari", LIEO="Olbia", ELLX="Luxembourg", EDDV="Hanover", EPMO="Warsaw Modlin", LEGR="Granada", LZIB="Bratislava", LPPD="Ponta Delgada",
+             LICT="Trapani", FMEE="Réunion", TFFR="Guadeloupe", TFFF="Martinique", SOCA="Cayenne", FMCZ="Mayotte", TFFJ="Saint Barthélemy", LIBP="Pescara",
+             LEXJ="Santander", LIPY="Ancona", LKMT="Ostrava", LIPR="Rimini", EPBY="Bydgoszcz", EPSC="Szczecin", EPLL="Łódź", LIRZ="Perugia", LGPZ="Preveza",
+             LTAZ="Nevşehir", LTCI="Van", LRSV="Suceava", LRBC="Bacău", LEST="Santiago de Compostela", LICA="Lamezia Terme", LTAJ="Gaziantep", LTAU="Kayseri",
+             LDDU="Dubrovnik", LJLJ="Ljubljana", LIMJ="Genoa", LRTR="Timișoara", LYNI="Niš", LWOH="Ohrid", EDLV="Weeze", LGMK="Mykonos", LGPA="Paros",
+             LGSK="Skiathos", LGHI="Chios", LGKV="Kavala", LGAL="Alexandroupoli", LIBC="Crotone", LPVZ="Viseu", LEMI="Murcia", LTCV="Şırnak", LTAR="Sivas",
+             LFKJ="Ajaccio", LFKB="Bastia", LFKC="Calvi", LFKF="Figari", LIEA="Alghero", LFMT="Montpellier", LEGE="Girona", LTFH="Samsun", LTFD="Balıkesir",
+             LRBS="Bucharest Băneasa", LELC="Murcia San Javier", LTAF="Adana", LTDB="Çukurova (Adana and Mersin)", LTAY="Denizli Çardak", ENRY="Moss Rygge", ESGP="Gothenburg Säve", ESSB="Stockholm Bromma", EDDT="Berlin Tegel", EDDI="Berlin Tempelhof")
 
 
 def stop(msg):
@@ -49,6 +57,8 @@ for code, a in json.load(open(ROOT / "archive" / "avia_paoa.json")).items():
         code = "FR_LFSB"
     labels.setdefault(code, a["label"])
     for y, (v, flag) in a["years"].items():
+        if (code, a["label"][:8], y) == ("DE_EDSB", "SINSHEIM", "2003"):  # a part-year figure under the wrong code
+            continue
         if v < 0 or v > 2e8:
             stop(f"{code} {y}: {v}")
         if v:
@@ -97,6 +107,8 @@ out = []
 for c in sorted(codes, key=lambda c: -total.get((c, last), 0)):
     if (c, last) in total:
         a, b = total.get((c, BEFORE)), total[c, last]
+        if c == "DE_EDDB":  # Schönefeld until October 2020, then the new airport that also replaced Tegel
+            a = None
         n = info(c)
         out.append([len(out) + 1, short(c, n[0]), n[0], n[1], country(c), *n[2:], a or "", last, b, f"{100 * (b / a - 1):.1f}" if a else ""])
 write("airports.csv", ["rank", "airport", "full_name", "place", "country", "iata", "icao", "latitude", "longitude", "passengers_2019", "latest_year", "passengers_latest", "change_percent"], out)
