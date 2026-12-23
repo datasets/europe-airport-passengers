@@ -1,0 +1,19 @@
+{
+  "retrieved": "2026-12-23",
+  "userAgent": "datahub-commons-refresh/1.0 (+https://github.com/datasets)",
+  "updatedByEurostat": "2026-12-03T23:00:00+0100",
+  "files": [
+    {
+      "name": "avia_paoa.json",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/avia_paoa?format=JSON&lang=en&freq=A&unit=PAS&tra_meas=PAS_CRD&tra_cov=TOTAL&schedule=TOTAL&sinceTimePeriod=2003",
+      "bytes": 233922,
+      "sha256": "2c1915bdacc7a3bdfd83da1693e6257fed4168690603c5c36e7e15639bb6931c"
+    },
+    {
+      "name": "airport-names.csv",
+      "url": "https://davidmegginson.github.io/ourairports-data/airports.csv",
+      "bytes": 39376,
+      "sha256": "cf98ac4412e96f48925221a642f7d200635fc1c305651013331392ba0795e78b"
+    }
+  ]
+}

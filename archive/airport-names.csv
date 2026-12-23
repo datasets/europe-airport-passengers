@@ -1,0 +1,614 @@
+icao,name,municipality,iata_code,latitude_deg,longitude_deg
+BIAR,Akureyri International Airport,Akureyri,AEY,65.656573,-18.072018
+BIEG,Egilsstaðir Airport,Egilsstaðir,EGS,65.2833023071289,-14.401399612426758
+BIIS,Ísafjörður Airport,Ísafjörður,IFJ,66.058098,-23.1353
+BIKF,Keflavik International Airport,Reykjavík,KEF,63.985001,-22.6056
+BIRK,Reykjavík Domestic Airport,Reykjavík,RKV,64.128732,-21.93759
+BIVM,Vestmannaeyjar Airport,Vestmannaeyjar,VEY,63.42430114746094,-20.278900146484375
+EBAW,Antwerp International Airport (Deurne),Antwerp,ANR,51.190667,4.463153
+EBBR,Brussels Airport,Zaventem,BRU,50.901402,4.48444
+EBCI,Brussels South Charleroi Airport,Charleroi,CRL,50.461963,4.459562
+EBLG,Liège Airport,Grâce-Hollogne,LGG,50.638574,5.443897
+EBOS,Ostend-Bruges International Airport,Oostende,OST,51.1998,2.874673
+EDAC,Leipzig–Altenburg Airport,Nobitz,AOC,50.981945,12.506389
+EDAH,Heringsdorf Airport,Zirchow,HDF,53.8787,14.1523
+EDBC,Cochstedt Airport,Hecklingen,CSO,51.8564,11.4203
+EDBH,Stralsund-Barth Airport,Barth,BBH,54.338253,12.710515
+EDBM,Magdeburg City Airfield,Magdeburg,,52.073612,11.626389
+EDCG,Rügen Airport,Dreschvitz,GTI,54.38347,13.325542
+EDDB,Berlin Brandenburg Airport,Berlin,BER,52.361738,13.502341
+EDDC,Dresden Airport,Dresden,DRS,51.134123,13.767831
+EDDE,Erfurt-Weimar Airport,Erfurt,ERF,50.978281,10.960713
+EDDF,Frankfurt Main Airport,Frankfurt am Main,FRA,50.026706,8.55835
+EDDG,Münster Osnabrück Airport,Greven,FMO,52.133816,7.688482
+EDDH,Hamburg Helmut Schmidt Airport,Hamburg,HAM,53.630402,9.98823
+EDDK,Cologne Bonn Airport,Köln (Cologne),CGN,50.865898,7.14274
+EDDL,Düsseldorf Airport,Düsseldorf,DUS,51.289501,6.76678
+EDDM,Munich Airport,Munich,MUC,48.353802,11.7861
+EDDN,Nuremberg Airport,Nuremberg,NUE,49.498699,11.078056
+EDDP,Leipzig/Halle Airport,Schkeuditz,LEJ,51.420657,12.232705
+EDDR,Saarbrücken Airport,Saarbrücken,SCN,49.214545,7.109735
+EDDS,Stuttgart Airport,Stuttgart,STR,48.689899,9.22196
+EDDV,Hannover Airport,Hannover,HAJ,52.461102,9.68508
+EDDW,Bremen Airport,Bremen,BRE,53.046786,8.78932
+EDFE,Frankfurt-Egelsbach Airport,Egelsbach,,49.96,8.643043
+EDFH,Frankfurt-Hahn Airport,Frankfurt am Main (Lautzenhausen),HHN,49.946353,7.261734
+EDFM,Mannheim-City Airport,Mannheim,MHG,49.473057,8.514167
+EDFV,Worms Airfield,Worms,,49.606945,8.368333
+EDGS,Siegerland Airport,Burbach,SGE,50.707699,8.08297
+EDHI,Hamburg-Finkenwerder Airport,Hamburg,XFW,53.535278,9.835556
+EDHK,Kiel-Holtenau Airport,Kiel,KEL,54.37957,10.145266
+EDHL,Lübeck Blankensee Airport,Lübeck,LBC,53.805401,10.7192
+EDJA,Memmingen Allgau Airport,Memmingen,FMM,47.988092,10.238248
+EDKB,Bonn-Hangelar Airfield,Bonn,,50.76889,7.163333
+EDLE,Essen-Mülheim Airport,Essen,ESS,51.402302,6.93733
+EDLN,Mönchengladbach Airport,Mönchengladbach,MGL,51.230278,6.504444
+EDLP,Paderborn Lippstadt Airport,Büren,PAD,51.612527,8.617459
+EDLV,Weeze (Niederrhein) Airport,Weeze,NRN,51.601362,6.141228
+EDLW,Dortmund Airport,Dortmund,DTM,51.518299,7.61224
+EDMA,Augsburg Airport,Augsburg,AGB,48.425278,10.931667
+EDML,Landshut Airfield,Landshut,,48.512019,12.034865
+EDMO,Oberpfaffenhofen Airport,Weßling,OBF,48.081402,11.2831
+EDMS,Straubing Airport,Atting,RBM,48.900833,12.516667
+EDNY,Bodensee Airport Friedrichshafen,Friedrichshafen,FDH,47.671299,9.51149
+EDOR,Stölln-Rhinow Airfield,Gollenberg,,52.740833,12.39
+EDQD,Bayreuth Airport,Bindlach,BYU,49.985001,11.64
+EDQM,Hof-Plauen Airport,Hof,HOQ,50.288544,11.852876
+EDRK,Koblenz-Winningen Airfield,Koblenz,,50.325558,7.528611
+EDRT,Trier-Föhren Airfield,Föhren,,49.863888,6.7875
+EDRZ,Zweibrücken Airport,Zweibrücken,ZQW,49.2094,7.40056
+EDSB,Karlsruhe Baden-Baden Airport,Rheinmünster,FKB,48.7794,8.0805
+EDTB,Baden-Oos Airfield,Baden-Baden,,48.791943,8.185833
+EDTD,Donaueschingen-Villingen Airfield,Donaueschingen,,47.973331,8.522222
+EDTF,Freiburg im Breisgau Airfield,Freiburg im Breisgau,,48.022778,7.8325
+EDTK,Sinsheim Airfield,Sinsheim,,49.2472,8.8938
+EDTO,Offenburg-Baden Airfield,Offenburg,,48.448134,7.92356
+EDTZ,Konstanz Airfield,Konstanz,,47.681435,9.139258
+EDVE,Braunschweig-Wolfsburg Airport,Braunschweig,BWE,52.319199,10.5561
+EDVK,Kassel Airport,Calden,KSF,51.418395,9.391638
+EDWE,Emden Airport,Emden,EME,53.391109,7.2275
+EDWG,Wangerooge Airport,Wangerooge,AGE,53.782544,7.919584
+EDWJ,Juist Airport,Juist,JUI,53.681421,7.056398
+EDWL,Langeoog Airport,Langeoog,LGO,53.742379,7.496345
+EDWR,Borkum Airport,Borkum,BMK,53.59639,6.709167
+EDWS,Norden-Norddeich Airport,Norddeich,NOD,53.633057,7.190278
+EDWY,Norderney Airport,Norderney,NRD,53.706944,7.23
+EDXB,Heide-Büsum Airport,Oesterdeichstrich,HEI,54.153332,8.901667
+EDXF,Flensburg-Schäferhaus Airport,Flensburg,FLF,54.773335,9.378889
+EDXH,Helgoland-Düne Airport,Helgoland,HGL,54.18528,7.915833
+EDXO,Sankt Peter-Ording Airport,Sankt Peter-Ording,PSH,54.308887,8.686944
+EDXP,Harle Airfield,Harlesiel,,53.706669,7.820278
+EDXW,Westerland Sylt Airport,Sylt,GWT,54.9132,8.34047
+EDXY,Wyk auf Föhr Airport,Wyk auf Föhr,OHR,54.684444,8.528333
+EETN,Lennart Meri Tallinn Airport,Tallinn,TLL,59.413246,24.83264
+EFET,Enontekio Airport,Enontekio,ENF,68.362602233887,23.424299240112
+EFHA,Halli Airport,Jämsä,KEV,61.856039,24.786686
+EFHE,Hernesaari Heliport,Helsinki,HEN,60.147778,24.924444
+EFHK,Helsinki Vantaa Airport,Helsinki (Vantaa),HEL,60.318363,24.963341
+EFHN,Hanko Airfield,Hanko,,59.848152,23.08507
+EFHV,Hyvinkää Airfield,Hyvinkää,HYV,60.6544,24.8811
+EFIM,Immola Airfield,Imatra,,61.249199,28.9037
+EFIV,Ivalo Airport,Ivalo,IVL,68.6073,27.4053
+EFJO,Joensuu Airport,Joensuu,JOE,62.658815,29.619398
+EFJY,Jyväskylä Airport,Jyväskylän Maalaiskunta,JYV,62.399502,25.678301
+EFKA,Kauhava Airfield,Kauhava,KAU,63.127102,23.051399
+EFKE,Kemi-Tornio Airport,Kemi / Tornio,KEM,65.778701782227,24.582099914551
+EFKI,Kajaani Airport,Kajaani,KAJ,64.2855,27.6924
+EFKK,Kokkola-Pietarsaari Airport,Kokkola / Kruunupyy,KOK,63.721199,23.143101
+EFKS,Kuusamo Airport,Kuusamo,KAO,65.987602,29.239401
+EFKT,Kittilä International Airport,Kittilä,KTT,67.700996,24.8468
+EFKU,Kuopio Airport,Kuopio / Siilinjärvi,KUO,63.007099,27.7978
+EFLN,Lieksa Nurmes Airfield,Nurmes,,63.511902,29.6292
+EFLP,Lappeenranta Airport,Lappeenranta,LPP,61.044601,28.144743
+EFMA,Mariehamn Airport,Mariehamn,MHQ,60.1222,19.898199
+EFMI,Mikkeli Airport,Mikkeli,MIK,61.6866,27.201799
+EFOU,Oulu Airport,Oulu / Oulunsalo,OUL,64.930099,25.354601
+EFPO,Pori Airport,Pori,POR,61.4617,21.799999
+EFPY,Pyhäsalmi Airfield,Pyhäjärvi,,63.731899,25.9263
+EFRO,Rovaniemi Airport,Rovaniemi,RVN,66.563327,25.829751
+EFSA,Savonlinna Airport,Savonlinna,SVL,61.9431,28.945101
+EFSI,Seinäjoki Airport,Seinäjoki / Ilmajoki,SJY,62.692101,22.8323
+EFSO,Sodankyla Airport,Sodankyla,SOT,67.3949966431,26.6191005707
+EFTP,Tampere-Pirkkala Airport,Tampere / Pirkkala,TMP,61.414101,23.604401
+EFTU,Turku Airport,Turku,TKU,60.514099,22.2628
+EFUT,Utti Air Base,Utti / Valkeala,UTI,60.8964,26.9384
+EFVA,Vaasa Airport,Vaasa,VAA,63.05023,21.762543
+EFVR,Varkaus Airport,Varkaus / Joroinen,VRK,62.171101,27.868601
+EHAM,Amsterdam Airport Schiphol,Amsterdam,AMS,52.308601,4.76389
+EHBK,Maastricht Aachen Airport,Maastricht,MST,50.911087,5.769401
+EHEH,Eindhoven Airport,Eindhoven,EIN,51.4500999451,5.37452983856
+EHGG,Groningen Airport Eelde,Groningen,GRQ,53.119107,6.577652
+EHRD,Rotterdam The Hague Airport,Rotterdam,RTM,51.956902,4.43722
+EICK,Cork International Airport,Cork,ORK,51.841301,-8.49111
+EICM,Galway Airport,Galway,,53.300201,-8.94159
+EIDW,Dublin Airport,Dublin,DUB,53.428713,-6.262121
+EIKN,Ireland West Airport Knock,Charlestown,NOC,53.910439,-8.817002
+EIKY,Kerry Airport,Farranfore,KIR,52.180901,-9.52378
+EINN,Shannon Airport,Shannon,SNN,52.702,-8.92482
+EKAH,Aarhus Airport,Aarhus,AAR,56.303331,10.618286
+EKBI,Billund Airport,Billund,BLL,55.740335,9.157019
+EKCH,Copenhagen Kastrup Airport,Copenhagen,CPH,55.617900848389,12.656000137329
+EKEB,Esbjerg Airport,Esbjerg,EBJ,55.525902,8.5534
+EKKA,Midtjyllands Airport / Air Base Karup,Karup,KRP,56.297139,9.104311
+EKRK,Copenhagen Roskilde Airport,Roskilde,RKE,55.585602,12.1314
+EKRN,Bornholm Airport,Rønne,RNN,55.063301,14.7596
+EKSB,Sønderborg Airport,Sønderborg,SGD,54.96440124511719,9.791729927062988
+EKTS,Thisted Airport,Thisted,TED,57.068802,8.70522
+EKYT,Aalborg Airport,Aalborg,AAL,57.094763,9.84993
+ELLX,Luxembourg-Findel International Airport,Luxembourg,LUX,49.626845,6.212134
+ENAL,Ålesund Airport,Ålesund,AES,62.560443,6.110845
+ENAN,"Andøya Airport, Andenes",Andenes,ANX,69.295193,16.139379
+ENAS,"Ny-Ålesund Airport, Hamnerabben",Ny-Ålesund,,78.927498,11.8743
+ENAT,Alta Airport,Alta,ALF,69.976097,23.3717
+ENBA,"Barentsburg Heliport, Heerodden",Barentsburg,,78.101098,14.205777
+ENBG,Grønneviksøren (Haukeland Sykehus) Heliport,Bergen,,60.37988,5.346029
+ENBJ,Bjørnøya Heliport,Herwighamna,,74.5038889,19
+ENBL,"Førde Airport, Bringeland",Førde,FDE,61.391102,5.75694
+ENBM,Bømoen Airfield,Tjukkebygdi,,60.638098,6.499786
+ENBN,"Brønnøysund Airport, Brønnøy",Brønnøy,BNN,65.461098,12.2175
+ENBO,Bodø Airport,Bodø,BOO,67.269203,14.3653
+ENBR,"Bergen Airport, Flesland",Bergen,BGO,60.2934,5.21814
+ENBS,Båtsfjord Airport,Båtsfjord,BJF,70.60025,29.692612
+ENBV,Berlevåg Airport,Berlevåg,BVG,70.871517,29.034097
+ENCN,Kristiansand Airport,Kristiansand(Kjevik),KRS,58.204201,8.08537
+ENDI,Geilo Airport Dagali,Dagali,,60.416679,8.51277
+ENDO,Dokka Thomlevold Airfield,Dokka,,60.833302,9.91667
+ENDU,Bardufoss Airport,Målselv,BDU,69.055801,18.5404
+ENEG,"Hønefoss Airfield, Eggemoen",Hønefoss,,60.214672,10.318737
+ENEV,Harstad/Narvik Airport,Evenes,EVE,68.491302,16.678101
+ENFA,Flatval Airfield,Frøya,,63.7006,8.76057
+ENFB,Statfjord B,,,61.20639,1.82889
+ENFD,Førde Central Hospital Heliport,Førde,,61.456302,5.890432
+ENFG,"Fagernes Airport, Leirin",Fagernes,,61.015598,9.28806
+ENFJ,"Fedje Heliport, Høgden",Fedje,,60.765738,4.733014
+ENFL,Florø Airport,Florø,FRO,61.583599090576,5.0247201919556
+ENFY,Fyresdal Airfield,Fyresdal,,59.202784,8.087625
+ENGK,"Arendal Airfield, Gullknapp",,,58.516701,8.7
+ENGM,Oslo Airport,Oslo (Gardermoen),OSL,60.193901,11.1004
+ENHA,"Hamar Lufthavn, Stavsberg",Hamar,HMR,60.8181,11.068
+ENHD,"Haugesund Airport, Karmøy",Karmøy,HAU,59.345299,5.20836
+ENHF,Hammerfest Airport,Hammerfest,HFT,70.679703,23.6686
+ENHK,Hasvik Airport,Hasvik,HAA,70.486702,22.1397
+ENHN,Elverum Starmoen Airfield,Elverum,,60.876399,11.675513
+ENHO,Hopen Heliport,,,76.508067,25.014337
+ENHS,Hokksund Airfield,Øvre Eiker,,59.759927,9.919506
+ENHT,Hattfjelldal Airfield,Hattfjelldal,,65.594704,13.9892
+ENHV,"Honningsvåg Airport, Valan",Honningsvåg,HVG,71.009697,25.983601
+ENJA,Jan Mayensfield,,,70.944117,-8.652074
+ENJB,Jarlsberg Airfield,Tønsberg,,59.299232,10.369844
+ENKA,Kautokeino Airfield,Kautokeino,,69.040298,23.034
+ENKB,"Kristiansund Airport, Kvernberget",Kvernberget,KSU,63.111801,7.82452
+ENKJ,"Lillestrøm Airfield, Kjeller",Kjeller,,59.969089,11.040482
+ENKL,Gol Airport,Klanten flyplass,GLL,60.791066,9.048672
+ENKR,"Kirkenes Airport, Høybuktmoen",Kirkenes,KKN,69.7258,29.8913
+ENLI,Lista Airport,Farsund,,58.099499,6.62605
+ENLK,Leknes Airport,Leknes,LKN,68.152496337891,13.609399795532
+ENLU,Lunde Nome Airfield,Lunde Nome,,59.298004,9.132011
+ENMH,Mehamn Airport,Mehamn,MEH,71.029701,27.8267
+ENML,"Molde Airport, Årø",Årø,MOL,62.744701,7.2625
+ENMS,"Mosjøen Airport, Kjærstad",Mosjøen,MJF,65.783997,13.2149
+ENNA,"Lakselv Airport, Banak",Lakselv,LKL,70.068802,24.973499
+ENNM,Namsos Airport,Namsos,OSY,64.472198,11.5786
+ENNO,Notodden Airport,Notodden,NTB,59.565071,9.213152
+ENOA,Oseberg A Platform,,,60.491402,2.82556
+ENOL,Ørland Airport,Ørland,OLA,63.69889831542969,9.604000091552734
+ENOP,Fagerhaug Airfield,,,62.651323,9.851646
+ENOV,"Ørsta-Volda Airport, Hovden",Ørsta,HOV,62.180000305176,6.0741000175476
+ENRA,"Mo i Rana Airport, Røssvoll",Mo i Rana,MQN,66.363899230957,14.301400184631
+ENRG,Rognan Airfield,Saltdal,,67.098297,15.4111
+ENRI,Ringebu Airfield Frya,Frya,,61.545440673,10.061588287
+ENRK,Rakkestad Astorp Airfield,Rakkestad,,59.397499,11.3469
+ENRM,"Rørvik Airport, Ryum",Rørvik,RVK,64.838302612305,11.14610004425
+ENRO,Røros Airport,Røros,RRS,62.578399658203,11.342300415039
+ENRS,Røst Airport,Røst,RET,67.526482,12.101575
+ENRV,Reinsvoll Airfield,Reinsvoll,,60.672199,10.5675
+ENRY,"Moss Airport, Rygge",Oslo,,59.378817,10.785439
+ENSB,"Svalbard Airport, Longyear",Longyearbyen,LYR,78.246101,15.4656
+ENSD,"Sandane Airport, Anda",Sandane,SDN,61.830002,6.10583
+ENSG,"Sogndal Airport, Haukåsen",Sogndal,SOG,61.156101,7.13778
+ENSH,"Svolvær Airport, Helle",Svolvær,SVJ,68.243301,14.6692
+ENSK,"Stokmarknes Airport, Skagen",Hadsel,SKN,68.578827,15.033417
+ENSL,Sleipner A Platform,,,58.366699,1.90694
+ENSN,Skien Airport,Geiteryggen,,59.185001,9.56694
+ENSO,"Stord Airport, Sørstokken",Leirvik,SRP,59.791901,5.34085
+ENSR,Sørkjosen Airport,Sørkjosen,SOJ,69.786797,20.9594
+ENSS,"Vardø Airport, Svartnes",Vardø,VAW,70.3554,31.044901
+ENST,"Sandnessjøen Airport, Stokka",Alstahaug,SSJ,65.956802,12.4689
+ENTC,Tromsø Airport,Tromsø,TOS,69.683296,18.9189
+ENTO,"Sandefjord Airport, Torp",Sandefjord(Torp),TRF,59.186699,10.2586
+ENTS,Trysil Sæteråsen Airfield,,,61.229279,12.266407
+ENTY,Tynset Airfield,Tynset,,62.256901,10.6694
+ENUK,Aasgard A FPSO Helideck,Block 6506/12 - Asgard field,,65.064144,6.725689
+ENUL,Os Vaksinen Ulven Airfield,Ulven,,60.1922,5.4225
+ENUR,Heidrun B Helipad,Norwegian Sea,,65.34333,7.36722
+ENVA,"Trondheim Airport, Værnes",Trondheim,TRD,63.457802,10.924
+ENVD,Vadsø Airport,Vadsø,VDS,70.0653,29.8447
+ENVE,Valle Airfield Åraksøyne,Valle,,59.031723,7.554903
+ENVR,Værøy Heliport,Værøy,VRY,67.654555,12.727257
+ENWG,Gudrun Helipad,,,58.845,1.74333
+ENWS,Eldfisk S Helipad,North Sea,,56.37361,3.26278
+ENWV,Valhall PH Helipad,North Sea,,56.28333,3.4
+ENWY,Yme Inspirer Heliport Offshore,Yme Inspirer,,57.4888,4.3212
+ENXA,Ekofisk A Platform,,,56.520301818847656,3.2213900089263916
+ENZV,"Stavanger Airport, Sola",Stavanger,SVG,58.876701,5.63778
+EPBY,Ignacy Jan Paderewski Bydgoszcz Airport,Bydgoszcz,BZG,53.096802,17.977699
+EPGD,Gdańsk Lech Wałęsa Airport,Gdańsk,GDN,54.377602,18.4662
+EPKK,Kraków John Paul II International Airport,Balice,KRK,50.077702,19.7848
+EPKT,Katowice Wojciech Korfanty International Airport,Katowice,KTW,50.476015,19.080705
+EPLB,Lublin Airport,Lublin,LUZ,51.240157,22.713461
+EPLL,Łódź Władysław Reymont Airport,Łódź,LCJ,51.721901,19.3981
+EPMO,Warsaw Modlin Airport,Nowy Dwór Mazowiecki,WMI,52.451099,20.6518
+EPPO,Poznań-Ławica Airport,Poznań,POZ,52.421598,16.823359
+EPRZ,Rzeszów-Jasionka Airport,Jasionka,RZE,50.109791,22.024155
+EPSC,Solidarity Szczecin–Goleniów Airport,Szczecin(Glewice),SZZ,53.584702,14.9022
+EPSY,Olsztyn-Mazury Airport,Szymany,SZY,53.481899,20.9377
+EPWA,Warsaw Chopin Airport,Warsaw,WAW,52.165699,20.9671
+EPWR,Copernicus Wrocław Airport,Wrocław,WRO,51.103719,16.882096
+ESDF,Ronneby Airport,Ronneby,RNB,56.266701,15.265
+ESGG,Göteborg Landvetter Airport,Göteborg,GOT,57.6628,12.2798
+ESGJ,Jönköping Airport,Jönköping,JKG,57.757598876953125,14.068699836730957
+ESGP,Säve Airport,Göteborg,GSE,57.7747,11.8704
+ESKN,Stockholm Skavsta Airport,Nyköping,NYO,58.789656,16.911479
+ESMQ,Kalmar Airport,Kalmar,KLR,56.685501,16.2876
+ESMS,Malmö Sturup Airport,Malmö,MMX,55.535564,13.376327
+ESMX,Växjö Kronoberg Airport,Växjö,VXO,56.929100036621094,14.727999687194824
+ESNN,Sundsvall-Härnösand Airport,Sundsvall/ Härnösand,SDL,62.528099060058594,17.443899154663086
+ESNO,Örnsköldsvik Airport,Örnsköldsvik,OER,63.40829849243164,18.989999771118164
+ESNQ,Kiruna Airport,Kiruna,KRN,67.821999,20.3368
+ESNS,Skellefteå Airport,Skellefteå,SFT,64.62480163574219,21.076900482177734
+ESNU,Umeå Airport,Umeå,UME,63.791801,20.282801
+ESNZ,Åre Östersund Airport,Östersund,OSD,63.193546,14.504168
+ESOE,Örebro Airport,Örebro,ORB,59.22370147705078,15.038000106811523
+ESOK,Karlstad Airport,Karlstad,KSD,59.444698,13.3374
+ESOW,Stockholm Västerås Airport,Stockholm / Västerås,VST,59.589401,16.6336
+ESPA,Luleå Airport,Luleå,LLA,65.5438,22.122
+ESSA,Stockholm-Arlanda Airport,Stockholm,ARN,59.64849,17.928829
+ESSB,Stockholm-Bromma Airport,Stockholm,BMA,59.354401,17.9417
+ESSL,Linköping City Airport,Linköping,LPI,58.404909,15.684499
+ESSP,Norrköping Airport,Norrköping,NRK,58.586299896240234,16.250600814819336
+ESSV,Visby Airport,Visby,VBY,57.6628,18.346201
+ESTA,Ängelholm-Helsingborg Airport,Ängelholm,AGH,56.29610061645508,12.847100257873535
+ETNL,Rostock-Laage Airport,Laage,RLG,53.918201,12.2783
+ETSI,Ingolstadt Manching Airport,Manching,IGS,48.7156982421875,11.534000396728516
+EVRA,Riga International Airport,Riga,RIX,56.920752,23.970711
+EYKA,Kaunas International Airport,Kaunas,KUN,54.963965,24.08582
+EYPA,Palanga International Airport,Palanga,PLQ,55.973202,21.093901
+EYSA,Šiauliai International Airport,Šiauliai,SQQ,55.89390182495117,23.395000457763672
+EYVI,Vilnius International Airport,Vilnius,VNO,54.634102,25.285801
+FMCZ,Dzaoudzi Pamandzi International Airport,Dzaoudzi,DZA,-12.809319,45.281815
+FMEE,Roland Garros Airport,Sainte-Marie,RUN,-20.890087,55.518894
+FMEP,Saint-Pierre Pierrefonds Airport,Saint-Pierre,ZSE,-21.319362,55.422506
+GCFV,Fuerteventura Airport,El Matorral,FUE,28.4527,-13.8638
+GCHI,El Hierro Airport,El Hierro Island,VDE,27.8148,-17.8871
+GCLA,La Palma Airport,"Sta Cruz de la Palma, La Palma Island",SPC,28.626499,-17.7556
+GCLP,Gran Canaria Airport,Gran Canaria Island,LPA,27.9319,-15.3866
+GCRR,César Manrique-Lanzarote Airport,San Bartolomé,ACE,28.945499,-13.6052
+GCTS,Tenerife Sur Airport,Tenerife,TFS,28.0445,-16.5725
+GCXO,Tenerife Norte-Ciudad de La Laguna Airport,Tenerife,TFN,28.482752,-16.341707
+GEML,Melilla Airport,Melilla,MLN,35.2798,-2.95626
+LBBG,Burgas Airport,Burgas,BOJ,42.569917,27.515173
+LBPD,Plovdiv International Airport,Plovdiv,PDV,42.067799,24.8508
+LBSF,Sofia Airport,Sofia,SOF,42.696357,23.417671
+LBWN,Varna Airport,Varna,VAR,43.232101,27.8251
+LCLK,Larnaca International Airport,Larnaca,LCA,34.875099,33.624901
+LCPH,Paphos International Airport,Paphos,PFO,34.717999,32.485699
+LDDU,Dubrovnik Ruđer Bošković Airport,Dubrovnik,DBV,42.562247,18.265543
+LDPL,Pula Airport,Pula,PUY,44.893501,13.9222
+LDRI,Rijeka Airport,Rijeka(Omišalj),RJK,45.216376,14.57085
+LDSP,Split Saint Jerome Airport,Split,SPU,43.538898,16.298
+LDZA,Zagreb Franjo Tuđman International Airport,Velika Gorica,ZAG,45.742901,16.0688
+LDZD,Zadar Airport,Zadar,ZAD,44.096986,15.353565
+LEAL,Alicante-Elche Miguel Hernández Airport,Alicante,ALC,38.2822,-0.558156
+LEAM,Almería Airport,Almería,LEI,36.843899,-2.3701
+LEAS,Asturias Airport,Ranón,OVD,43.563599,-6.03462
+LEBB,Bilbao Airport,Bilbao,BIO,43.301102,-2.91061
+LEBL,Josep Tarradellas Barcelona-El Prat Airport,Barcelona,BCN,41.2971,2.07846
+LECO,A Coruña Airport,Culleredo,LCG,43.302101,-8.37726
+LEGE,Girona-Costa Brava Airport,Girona,GRO,41.904639,2.761774
+LEGR,F.G.L. Airport Granada-Jaén Airport,Granada,GRX,37.188702,-3.77736
+LEIB,Ibiza Airport,Ibiza (Eivissa),IBZ,38.872898,1.37312
+LEJR,Jerez Airport,Jerez de la Frontera,XRY,36.744598,-6.06011
+LELC,San Javier Airport,San Javier,,37.775002,-0.812389
+LEMD,Adolfo Suárez Madrid–Barajas Airport,Madrid,MAD,40.493407,-3.572249
+LEMG,Málaga-Costa del Sol Airport,Málaga,AGP,36.678234,-4.500208
+LEMH,Menorca Airport,Mahón (Maó),MAH,39.862598,4.21865
+LEMI,Region of Murcia International Airport,Corvera,RMU,37.802852,-1.124884
+LEPA,Palma de Mallorca Airport,Palma de Mallorca,PMI,39.551701,2.73881
+LEPP,Pamplona Airport,Pamplona,PNA,42.77,-1.64633
+LERS,Reus Airport,Reus,REU,41.147509,1.168354
+LESO,San Sebastián Airport,Hondarribia,EAS,43.356499,-1.79061
+LEST,Santiago-Rosalía de Castro Airport,Santiago de Compostela,SCQ,42.896301,-8.41514
+LETO,Madrid–Torrejón Airport / Torrejón Air Base,Madrid,TOJ,40.487875,-3.456808
+LEVC,Valencia Airport,Valencia,VLC,39.489162,-0.480961
+LEVD,Valladolid Airport,Valladolid,VLL,41.7061,-4.85194
+LEVT,Vitoria Airport,Alava,VIT,42.882801,-2.72447
+LEVX,Vigo Airport,Vigo,VGO,42.2318,-8.62677
+LEXJ,Seve Ballesteros-Santander Airport,Santander,SDR,43.427101,-3.82001
+LEZG,Zaragoza Airport,Zaragoza,ZAZ,41.666199,-1.04155
+LEZL,Seville Airport,Seville,SVQ,37.417999,-5.89311
+LFAT,Le Touquet-Côte d'Opale Airport,Le Touquet-Paris-Plage,LTQ,50.518284,1.621656
+LFBA,Agen La Garenne airport,Agen,AGF,44.174171,0.59309
+LFBD,Bordeaux–Mérignac Airport,Bordeaux,BOD,44.82865,-0.715356
+LFBE,Bergerac Dordogne-Périgord airport,Bergerac,EGC,44.825298,0.518611
+LFBH,La Rochelle Île de Ré Airport,La Rochelle,LRH,46.179199,-1.19528
+LFBI,Poitiers-Biard Airport,Poitiers/Biard,PIS,46.5877,0.306666
+LFBL,Limoges Airport,Limoges/Bellegarde,LIG,45.862801,1.17944
+LFBO,Toulouse-Blagnac Airport,Toulouse/Blagnac,TLS,43.629101,1.36382
+LFBP,Pau Pyrénées Airport,Pau/Pyrénées (Uzein),PUF,43.380001,-0.418611
+LFBT,Tarbes-Lourdes-Pyrénées Airport,Tarbes/Lourdes/Pyrénées,LDE,43.178699,-0.006439
+LFBU,Angoulême Brie-Champniers airport,Angoulême,ANG,45.729198,0.221456
+LFBX,Périgueux-Bassillac Airport,Périgueux/Bassillac,PGX,45.198101,0.815556
+LFBZ,Biarritz Pays Basque airport,Biarritz,BIQ,43.468372,-1.523223
+LFCK,Castres Mazamet Airport,Castres,DCM,43.556301,2.28918
+LFCR,Rodez–Aveyron Airport,Rodez/Marcillac,RDZ,44.407902,2.48267
+LFDN,Rochefort-Saint-Agnant (BA 721) Airport,Rochefort/Saint-Agnant,RCO,45.887798,-0.983056
+LFEC,Ouessant Airport,Ushant,OUI,48.4632,-5.06358
+LFGJ,Dole Tavaux Airport,Dole,DLE,47.038955,5.427589
+LFHP,Le Puy-Loudes Airfield,"Chaspuzac, Haute-Loire",LPY,45.0807,3.76289
+LFJL,Metz-Nancy-Lorraine Airport,Goin,ETZ,48.982101,6.25132
+LFJR,Angers Marcé airport,Angers,ANE,47.560299,-0.312222
+LFKB,Bastia-Poretta International airport,Bastia,BIA,42.5527,9.48373
+LFKC,Calvi Sainte Catherine Airport,Calvi,CLY,42.530422,8.792984
+LFKF,Figari Sud-Corse Airport,Figari,FSC,41.50185,9.097092
+LFKJ,Ajaccio Napoléon Bonaparte airport,Ajaccio,AJA,41.923599,8.80292
+LFLB,Chambéry Aix les Bains airport,Chambéry,CMF,45.6381,5.88023
+LFLC,Clermont-Ferrand Auvergne airport,Clermont-Ferrand,CFE,45.786701,3.16917
+LFLJ,Courchevel Altiport,Saint-Bon,CVF,45.397531,6.63498
+LFLL,Lyon Saint-Exupéry Airport,"Colombier-Saugnieu, Rhône",LYS,45.725996,5.090139
+LFLP,Annecy Meythet airport,Annecy,NCY,45.928947,6.0987
+LFLS,Grenoble Alpes Isère Airport,Grenoble,GNB,45.3629,5.32937
+LFLW,Aurillac airport,Aurillac,AUR,44.891399,2.42194
+LFLX,Châteauroux Déols airport,Châteauroux,CHR,46.860221,1.728326
+LFLY,Lyon Bron Airport,"Chassieu, Lyon",LYN,45.727947,4.943991
+LFMD,Cannes Mandelieu Airport,Cannes,CEQ,43.547998,6.955176
+LFMH,Saint-Étienne-Bouthéon Airport,"Andrézieux-Bouthéon, Loire",EBU,45.5406,4.29639
+LFMK,Carcassonne Salvaza Airport,Carcassonne,CCF,43.216,2.30632
+LFML,Marseille Provence Airport,"Marignane, Bouches-du-Rhône",MRS,43.438088,5.2125
+LFMN,Nice-Côte d'Azur Airport,"Nice, Alpes-Maritimes",NCE,43.658401,7.21587
+LFMP,Perpignan-Rivesaltes (Llabanère) Airport,Perpignan/Rivesaltes,PGF,42.740398,2.87067
+LFMQ,Le Castellet Airport,"Le Castellet, Var",CTT,43.252499,5.78519
+LFMT,Montpellier-Méditerranée Airport,Montpellier/Méditerranée,MPL,43.576199,3.96301
+LFMU,Béziers Vias airport,Béziers,BZR,43.323502,3.3539
+LFMV,Avignon Caumont airport,Avignon,AVN,43.907299,4.90183
+LFOB,Beauvais-Tillé airport,Beauvais,BVA,49.454399,2.11278
+LFOH,Le Havre-Octeville Airport,Le Havre,LEH,49.534038,0.088406
+LFOK,Chalons Vatry airport,Chalons en Champagne,XCR,48.77333,4.20611
+LFOP,Rouen Vallée de Seine Airport,Boos,URO,49.384887,1.179142
+LFOT,Tours Val de Loire Airport,"Tours, Indre-et-Loire",TUF,47.432201,0.727606
+LFPG,Charles de Gaulle International Airport,"Paris (Roissy-en-France, Val-d'Oise)",CDG,49.00896,2.554117
+LFPO,Paris-Orly Airport,"Paris (Orly, Val-de-Marne)",ORY,48.729499,2.358963
+LFQQ,Lille Airport,Lesquin,LIL,50.566564,3.102429
+LFRB,Brest Bretagne airport,Brest,BES,48.447899,-4.41854
+LFRC,Cherbourg Manche airport,Cherbourg,CER,49.650101,-1.47028
+LFRD,Dinard Pleurtuit Saint-Malo airport,Dinard,DNR,48.5877,-2.07996
+LFRG,Deauville Normandie airport,Deauville,DOL,49.365237,0.154481
+LFRH,Lorient South Brittany (Bretagne Sud) Airport,Lorient/Lann/Bihoué,LRT,47.760601,-3.44
+LFRK,Caen Carpiquet airport,Caen,CFR,49.17678,-0.454883
+LFRM,Le Mans-Arnage Airport,"Le Mans, Sarthe",LME,47.948604,0.201702
+LFRN,Rennes-Saint-Jacques Airport,"Saint-Jacques-de-la-Lande, Ille-et-Vilaine",RNS,48.0695,-1.73479
+LFRO,Lannion Airport,Lannion,LAI,48.754398,-3.47166
+LFRQ,Quimper-Cornouaille Airport,Quimper/Pluguffan,UIP,47.973031,-4.169655
+LFRS,Nantes Atlantique Airport,Nantes,NTE,47.153198,-1.61073
+LFRT,Saint-Brieuc-Armor Airport,"Trémuson, Côtes-d'Armor",SBK,48.538628,-2.853518
+LFRZ,Saint-Nazaire-Montoir Airport,Saint-Nazaire/Montoir,SNR,47.31142,-2.152634
+LFSB,EuroAirport Basel–Mulhouse–Freiburg,Bâle / Mulhouse,BSL,47.60068,7.521117
+LFSD,Dijon Longvic airport,Dijon,DIJ,47.268902,5.09
+LFSG,Épinal Mirecourt Airport,Épinal,EPL,48.325001,6.06998
+LFST,Strasbourg Airport,Strasbourg,SXB,48.5383,7.62823
+LFTH,Toulon-Hyères Airport,"Hyères, Var",TLN,43.097301,6.14603
+LFTW,Nîmes-Arles-Camargue Airport,Nîmes/Garons,FNI,43.757401,4.41635
+LFTZ,La Môle Airport,Saint-Tropez,LTT,43.205399,6.482
+LGAL,Alexandroupoli Democritus Airport,Alexandroupolis,AXD,40.8559,25.956301
+LGAV,Athens Eleftherios Venizelos International Airport,Spata-Artemida,ATH,37.936401,23.9445
+LGBL,Nea Anchialos National Airport,Nea Anchialos,VOL,39.219601,22.7943
+LGHI,Chios Island National Airport,Chios Island,JKH,38.34320068359375,26.140600204467773
+LGIK,Ikaria Airport,Ikaria Island,JIK,37.6827011108,26.3470993042
+LGIO,Ioannina King Pyrrhus National Airport,Ioannina,IOA,39.6964,20.8225
+LGIR,Heraklion International Nikos Kazantzakis Airport,Heraklion,HER,35.339699,25.1803
+LGKA,Kastoria National Airport Aristotle,Argos Orestiko,KSO,40.446301,21.2822
+LGKC,Kithira Airport,Kithira Island,KIT,36.273978,23.016719
+LGKF,"Kefalonia International Airport ""Anna Pollatou""",Kefallinia Island,EFL,38.120098,20.5005
+LGKJ,Kastelorizo Airport,Kastelorizo Island,KZS,36.141701,29.576401
+LGKL,Kalamata Airport,Kalamata,KLX,37.06829833984375,22.02549934387207
+LGKO,"Kos International Airport ""Ippokratis""",Kos Island,KGS,36.794523,27.09115
+LGKP,Karpathos Airport,Karpathos Island,AOK,35.421398,27.146
+LGKR,Corfu Ioannis Kapodistrias International Airport,Kerkyra (Corfu),CFU,39.60145,19.912179
+LGKS,Kasos Airport,Kasos Island,KSJ,35.4213981628,26.909999847399998
+LGKV,Kavala Alexander the Great International Airport,Kavala,KVA,40.9133,24.6192
+LGKY,Kalymnos Airport,Kalymnos Island,JKL,36.9632987976,26.9405994415
+LGKZ,Kozani National Airport Filippos,Kozani,KZI,40.286098,21.840799
+LGLE,Leros Airport,Leros Island,LRS,37.184898,26.800301
+LGLM,Limnos Airport,Limnos Island,LXS,39.917098999,25.236299514799995
+LGMG,Megara Air Base,Megara,,37.981098,23.3654
+LGMK,Mykonos Island National Airport,Mykonos,JMK,37.435101,25.348101
+LGML,Milos Airport,Milos Island,MLO,36.696899,24.4769
+LGMT,Mytilene International Airport,Mytilene,MJT,39.057406,26.598629
+LGNX,Naxos Island National Airport,Naxos,JNX,37.0811,25.368099
+LGPA,Paros National Airport,Paros,PAS,37.020495,25.113195
+LGPL,Astypalaia Airport,Astypalaia Island,JTY,36.5798988342,26.3757991791
+LGPZ,Aktion National Airport,Preveza,PVK,38.925499,20.765301
+LGRP,"Rhodes International Airport ""Diagoras""",Rhodes,RHO,36.405399,28.086201
+LGRX,Patras Araxos Agamemnon Airport,Patras,GPA,38.1511,21.4256
+LGSA,Chania International Airport,Souda,CHQ,35.531207,24.150673
+LGSK,Skiathos Island National Airport,Skiathos,JSI,39.177101,23.5037
+LGSM,Samos Airport,Samos Island,SMI,37.689999,26.911699
+LGSO,Syros Airport,Syros Island,JSY,37.4227981567,24.950899124099998
+LGSR,Santorini International Airport,Santorini Island,JTR,36.400045,25.478638
+LGST,Sitia Airport,Crete Island,JSH,35.21609878540039,26.101299285888672
+LGSY,Skiros Airport,Skiros Island,SKU,38.9676017761,24.4871997833
+LGTS,Thessaloniki Macedonia International Airport,Thessaloniki,SKG,40.51928,22.970009
+LGZA,"Zakynthos International Airport ""Dionysios Solomos""",Zakynthos,ZTH,37.7509,20.8843
+LHBP,Budapest Liszt Ferenc International Airport,Budapest,BUD,47.43018,19.262393
+LHDC,Debrecen International Airport,Debrecen,DEB,47.489469,21.616278
+LIBC,Crotone Sant'Anna Pythagoras Airport,Isola di Capo Rizzuto (KR),CRV,38.9972,17.0802
+LIBD,Bari Karol Wojtyła International Airport,Bari,BRI,41.138901,16.760599
+LIBF,Foggia Gino Lisa Airport,Foggia (FG),FOG,41.433596,15.534566
+LIBG,Taranto-Grottaglie Marcello Arlotta Airport,Grottaglie,TAR,40.517502,17.4032
+LIBP,Abruzzo Airport,Pescara,PSR,42.431079,14.182981
+LIBR,Brindisi Airport,Brindisi,BDS,40.6576,17.947001
+LICA,Lamezia Terme Sant'Eufemia International Airport,Lamezia Terme (CZ),SUF,38.906214,16.246007
+LICB,Comiso Airport,Comiso,CIY,36.99583,14.60889
+LICC,Catania-Fontanarossa Airport,Catania,CTA,37.466801,15.0664
+LICD,Lampedusa Airport,Lampedusa,LMP,35.497898,12.6181
+LICG,Pantelleria Airport,Pantelleria (TP),PNL,36.816502,11.9689
+LICJ,Falcone–Borsellino Airport,Palermo,PMO,38.175999,13.091
+LICR,Reggio Calabria Airport,Reggio Calabria,REG,38.071201,15.6516
+LICT,Vincenzo Florio Airport Trapani-Birgi,Trapani (TP),TPS,37.9114,12.488
+LIEA,Alghero-Fertilia Airport,Alghero,AHO,40.632099,8.29077
+LIEE,Cagliari Elmas Airport,Cagliari,CAG,39.251499,9.05428
+LIEO,Olbia Costa Smeralda Airport,Olbia (SS),OLB,40.898953,9.518457
+LIMC,Milan Malpensa International Airport,Ferno (VA),MXP,45.6306,8.72811
+LIME,Il Caravaggio International Airport,Orio al Serio (BG),BGY,45.669362,9.708851
+LIMF,Turin Airport,Caselle Torinese (TO),TRN,45.200802,7.64963
+LIMJ,Genoa Cristoforo Colombo Airport,Genova (GE),GOA,44.412039,8.840732
+LIML,Milano Linate Airport,Segrate (MI),LIN,45.445099,9.27674
+LIMP,Parma Airport,Parma (PR),PMF,44.826351,10.29705
+LIMW,Aosta Corrado Gex Airport,Saint-Christophe (AO),AOT,45.738552,7.3683
+LIMZ,Cuneo International Airport,Levaldigi (CN),CUF,44.547458,7.623045
+LIPB,Bolzano Airport,Bolzano (BZ),BZO,46.459245,11.326125
+LIPE,Bologna Guglielmo Marconi Airport,Bologna,BLQ,44.5354,11.2887
+LIPH,Treviso Airport,Treviso (TV),TSF,45.648399,12.1944
+LIPK,Forlì-Luigi Ridolfi International Airport,Forlì (FC),FRL,44.194801,12.0701
+LIPO,Brescia Gabriele d'Annunzio Airport,Montichiari (BS),VBS,45.428902,10.3306
+LIPQ,Trieste Airport,Ronchi dei Legionari/Trieste,TRS,45.827862,13.466672
+LIPR,Federico Fellini International Airport,Rimini (RN),RMI,44.020024,12.612198
+LIPX,Verona Villafranca Valerio Catullo Airport,Caselle (VR),VRN,45.394955,10.887303
+LIPY,Marche Airport,Falconara Marittima (AN),AOI,43.616299,13.3623
+LIPZ,Venice Marco Polo Airport,Venezia (VE),VCE,45.505299,12.3519
+LIRA,Ciampino–G. B. Pastine International Airport,Rome,CIA,41.798769,12.595331
+LIRF,Rome–Fiumicino Leonardo da Vinci International Airport,Rome,FCO,41.804532,12.251998
+LIRN,Naples International Airport,Napoli,NAP,40.886002,14.2908
+LIRP,Pisa International Airport,Pisa (PI),PSA,43.683899,10.3927
+LIRQ,"Florence Airport, Peretola",Firenze (FI),FLR,43.808558,11.202822
+LIRZ,Perugia San Francesco d'Assisi – Umbria International Airport,Perugia (PG),PEG,43.095901,12.5132
+LJLJ,Ljubljana Jože Pučnik Airport,Zgornji Brnik,LJU,46.223701,14.4576
+LKCS,České Budějovice South Bohemian Airport,České Budějovice,JCL,48.948171,14.42832
+LKKV,Karlovy Vary Airport,Karlovy Vary,KLV,50.202999,12.915
+LKMT,Leoš Janáček Airport Ostrava,Mošnov,OSR,49.696301,18.111099
+LKPD,Pardubice Airport,Pardubice,PED,50.015049,15.73981
+LKPR,Václav Havel Airport Prague,Prague,PRG,50.100874,14.259911
+LKTB,Brno-Tuřany Airport,Brno,BRQ,49.151276,16.693972
+LMML,Malta International Airport,Valletta,MLA,35.845932,14.491546
+LOWG,Graz Airport,Feldkirchen bei Graz,GRZ,46.9911,15.4396
+LOWI,Innsbruck Airport,Innsbruck,INN,47.260278,11.343889
+LOWK,Klagenfurt Airport,Klagenfurt am Wörthersee,KLU,46.642502,14.3377
+LOWL,Linz-Hörsching Airport,Linz,LNZ,48.235362,14.188128
+LOWS,Salzburg Airport,Salzburg,SZG,47.793301,13.0043
+LOWW,Vienna International Airport,Vienna,VIE,48.110298,16.5697
+LPAZ,Santa Maria Airport,Vila do Porto,SMA,36.97140121459961,-25.17060089111328
+LPBG,Bragança Airport,Bragança,BGC,41.8578,-6.70713
+LPBJ,Beja Airport / Airbase,Beja,BYJ,38.078899,-7.9324
+LPCR,Corvo Airport,Corvo,CVU,39.671501,-31.1136
+LPCS,Cascais Airport,Cascais,CAT,38.724998,-9.35523
+LPFL,Flores Airport,Santa Cruz das Flores,FLW,39.455299377441406,-31.131399154663086
+LPFR,Faro - Gago Coutinho International Airport,Faro,FAO,37.015909,-7.970939
+LPGR,Graciosa Airport,Santa Cruz da Graciosa,GRW,39.092201232910156,-28.029800415039062
+LPHR,Horta Airport,Horta,HOR,38.519901275634766,-28.715900421142578
+LPLA,Lajes Airport,Praia da Vitória,TER,38.761799,-27.090799
+LPMA,Cristiano Ronaldo International Airport,Funchal,FNC,32.697812,-16.774613
+LPPD,João Paulo II Airport,Ponta Delgada,PDL,37.7411994934,-25.6979007721
+LPPI,Pico Airport,Pico Island,PIX,38.554298,-28.441299
+LPPM,Portimão Airport,Portimão,PRM,37.1493,-8.58396
+LPPR,Francisco de Sá Carneiro Airport,Porto,OPO,41.2481002808,-8.68138980865
+LPPS,Porto Santo Airport,Vila Baleira,PXO,33.0733985901,-16.3500003815
+LPPT,Lisbon Humberto Delgado Airport,Lisbon,LIS,38.7813,-9.13592
+LPSJ,São Jorge Airport,Velas,SJZ,38.665501,-28.1758
+LPVR,Vila Real Airport,Vila Real,VRL,41.2743,-7.72047
+LPVZ,Aerodromo Goncalves Lobato (Viseu Airport),Viseu,VSE,40.725498,-7.88899
+LQSA,Sarajevo International Airport,Sarajevo,SJJ,43.8246,18.331499
+LQTZ,Tuzla International Airport,Dubrave Gornje,TZL,44.459858,18.723627
+LRAR,Arad International Airport,Arad,ARW,46.176136,21.264322
+LRBC,Bacău George Enescu International  Airport,Bacău,BCM,46.5219,26.910299
+LRBM,Maramureș International Airport,Tăuții-Măgherăuș,BAY,47.658444,23.464445
+LRBS,Bucharest Băneasa Aurel Vlaicu International Airport,Bucharest,BBU,44.503133,26.102944
+LRCK,Mihail Kogălniceanu International Airport,Constanța,CND,44.362202,28.4883
+LRCL,Avram Iancu Cluj International Airport,Cluj-Napoca,CLJ,46.786042,23.685733
+LRCS,Caransebeş Airport,Caransebeş,CSB,45.420142,22.252507
+LRCV,Craiova International Airport,Craiova,CRA,44.3181,23.888599
+LRIA,Iaşi International Airport,Iaşi,IAS,47.179633,27.621431
+LROD,Oradea International Airport,Oradea,OMR,47.025299,21.9025
+LROP,Bucharest Henri Coandă International Airport,Otopeni,OTP,44.571792,26.103285
+LRSB,Sibiu International Airport,Sibiu,SBZ,45.785841,24.086666
+LRSM,Satu Mare International Airport,Satu Mare,SUJ,47.7033,22.8857
+LRSV,Suceava Ștefan cel Mare International Airport,Suceava,SCV,47.6875,26.354099
+LRTC,Tulcea Danube Delta Airport,Mihail Kogălniceanu,TCE,45.0625,28.7143
+LRTM,Târgu Mureş Transilvania International Airport,Recea,TGM,46.467701,24.4125
+LRTR,Timișoara Traian Vuia International Airport,Timişoara,TSR,45.809898,21.3379
+LSGG,Geneva International Airport,Geneva,GVA,46.238098,6.10895
+LSGS,Sion Airport,Sion,SIR,46.219166,7.326944
+LSZA,Lugano Airport,Agno,LUG,46.004299,8.91058
+LSZB,Bern Airport,Bern,BRN,46.912736,7.498819
+LSZH,Zürich Airport,Zurich,ZRH,47.458056,8.548056
+LSZR,Sankt Gallen Altenrhein Airport,St. Gallen,ACH,47.485001,9.56077
+LTAC,Esenboğa International Airport,Ankara,ESB,40.128101,32.995098
+LTAF,Adana Şakirpaşa Airport,Seyhan,ADA,36.982201,35.280399
+LTAI,Antalya International Airport,Antalya,AYT,36.898701,30.800501
+LTAJ,Gaziantep Oğuzeli International Airport,Gaziantep,GZT,36.947201,37.478699
+LTAL,Kastamonu Airport,Kastamonu,KFS,41.314201,33.795799
+LTAN,Konya Airport,Konya,KYA,37.979,32.561901
+LTAP,Amasya Merzifon Airport,Amasya,MZH,40.829399,35.521999
+LTAR,Sivas Nuri Demirağ Airport,Sivas,VAS,39.813801,36.9035
+LTAS,Zonguldak Çaycuma Airport,Zonguldak,ONQ,41.506401,32.0886
+LTAT,Malatya Erhaç Airport,Malatya,MLX,38.435298919699996,38.0909996033
+LTAU,Kayseri Erkilet International Airport,Kayseri,ASR,38.770401,35.495399
+LTAW,Tokat Airport,Tokat,TJK,40.32472,36.39056
+LTAY,Çardak Airport,Denizli,DNZ,37.7855987549,29.7012996674
+LTAZ,Nevşehir Kapadokya Airport,Nevşehir,NAV,38.7719,34.5345
+LTBA,İstanbul Atatürk Airport,Istanbul(Bakırköy),ISL,40.971913,28.823714
+LTBD,Aydın Çıldır Airport,Aydın,CII,37.815389,27.887566
+LTBF,Balıkesir Airport,Balıkesir,BZI,39.619301,27.926001
+LTBH,Çanakkale Airport,Çanakkale,CKZ,40.1376991272,26.4267997742
+LTBJ,Adnan Menderes International Airport,Gaziemir,ADB,38.2924,27.157
+LTBO,Uşak Airport,Uşak,USQ,38.681499,29.471701
+LTBQ,Cengiz Topel Airport,Kartepe,KCO,40.735001,30.0833
+LTBR,Bursa Yenişehir Airport,Yenişehir,YEI,40.255199,29.562599
+LTBS,Dalaman International Airport,Dalaman,DLM,36.7131,28.7925
+LTBU,Tekirdağ Çorlu Airport,Çorlu,TEQ,41.138199,27.9191
+LTBY,Hasan Polatkan Airport,Eskişehir,AOE,39.811644,30.519268
+LTBZ,Zafer Airport,Altıntaş,KZR,39.111107,30.130405
+LTCA,Elazığ Airport,Elazığ,EZS,38.597974,39.28348
+LTCB,Ordu–Giresun Airport,Ordu,OGU,40.966872,38.085995
+LTCC,Diyarbakır Airport,Diyarbakır,DIY,37.893902,40.201
+LTCD,Erzincan Airport,Erzincan,ERC,39.7102012634,39.527000427199994
+LTCE,Erzurum International Airport,Erzurum,ERZ,39.956501,41.1702
+LTCF,Kars Airport,Kars,KSY,40.562198638916016,43.1150016784668
+LTCG,Trabzon International Airport,Trabzon,TZX,40.995098,39.7897
+LTCI,Van Ferit Melen Airport,Van,VAN,38.46820068359375,43.332298278808594
+LTCJ,Batman Airport,Batman,BAL,37.929001,41.1166
+LTCK,Muş Airport,Muş,MSR,38.747798919677734,41.66120147705078
+LTCL,Siirt Airport,Siirt,SXZ,37.97890090942383,41.84040069580078
+LTCM,Sinop Airport,Sinop,NOP,42.018313,35.071774
+LTCN,Kahramanmaraş Airport,Kahramanmaraş,KCM,37.5388259888,36.9535217285
+LTCO,Ağrı Airport,Ağrı,AJI,39.655642,43.025742
+LTCP,Adıyaman Airport,Adıyaman,ADF,37.7314,38.468899
+LTCR,Mardin Airport,Mardin,MQM,37.223300933800004,40.6316986084
+LTCS,Şanlıurfa GAP Airport,Şanlıurfa,GNY,37.445663,38.895592
+LTCT,Iğdır Airport,Iğdır,IGD,39.976627,43.876648
+LTCU,Bingöl Airport,Bingöl,BGG,38.860131,40.594489
+LTCV,Şırnak Şerafettin Elçi Airport,Şırnak,NKT,37.3647,42.0582
+LTCW,Hakkari Yüksekova Airport,Hakkari,YKO,37.5497,44.2381
+LTDA,Hatay Airport,Antakya,HTY,36.36079,36.285589
+LTDB,Çukurova International Airport,Tarsus,COV,36.891478,35.071235
+LTFC,Süleyman Demirel International Airport,Isparta,ISE,37.8554,30.368401
+LTFD,Balıkesir Koca Seyit Airport,Edremit,EDO,39.552533,27.010192
+LTFE,Milas Bodrum International Airport,Bodrum,BJV,37.249314,27.66401
+LTFG,Gazipaşa-Alanya Airport,Gazipaşa,GZP,36.298832,32.297017
+LTFH,Samsun-Çarşamba Airport,Samsun,SZF,41.253988,36.567546
+LTFJ,Istanbul Sabiha Gökçen International Airport,"Pendik, Istanbul",SAW,40.898602,29.3092
+LTFM,İstanbul Airport,Istanbul,IST,41.274874,28.732136
+LTFO,Rize–Artvin Airport,Rize,RZV,41.179766,40.848802
+LWOH,Ohrid St. Paul the Apostle Airport,Ohrid,OHD,41.18,20.7423
+LWSK,Skopje International Airport,Ilinden,SKP,41.958087,21.622581
+LYBE,Belgrade Nikola Tesla Airport,Belgrade,BEG,44.818401,20.309099
+LYNI,Niš Constantine the Great Airport,Niš,INI,43.336538,21.856242
+LYPG,Podgorica Airport / Podgorica Golubovci Airbase,Podgorica,TGD,42.359402,19.2519
+LYTV,Tivat Airport,Tivat,TIV,42.404701,18.723301
+LZIB,M. R. Štefánik Airport,Bratislava,BTS,48.1702,17.2127
+LZKZ,Košice International Airport,Košice,KSC,48.663101,21.2411
+SOCA,Cayenne – Félix Eboué Airport,Matoury,CAY,4.819964,-52.361326
+TFFF,Martinique Aimé Césaire International Airport,Fort-de-France,FDF,14.591,-61.003201
+TFFG,Grand Case-l'Espérance Airport,Grand Case,SFG,18.100057,-63.047444
+TFFJ,St. Jean Airport,Gustavia,SBH,17.904398,-62.843333
+TFFM,Marie-Galante Airport,Grand-Bourg,GBJ,15.868925,-61.270087
+TFFR,Maryse Condé International Airport,Pointe-à-Pitre,PTP,16.265443,-61.532754
+TFFS,Terre-de-Haut Airport,Les Saintes,LSS,15.86439991,-61.5806007385

@@ -1,0 +1,512 @@
+{
+  "name": "europe-airport-passengers",
+  "title": "Passengers at European Airports",
+  "description": "Passengers at about 400 airports in 35 European countries, each year since 2003. Málaga handled 36% more people in 2025 than in 2019, Frankfurt 10% fewer. UK airports are not included.",
+  "keywords": [
+    "busiest airports in europe",
+    "airport passengers",
+    "passengers by airport",
+    "european airport traffic",
+    "air passenger statistics",
+    "istanbul airport passengers",
+    "airport recovery since 2019"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/",
+      "title": "DataHub's compilation and documentation only; Eurostat's figures remain under Eurostat's own reuse policy"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Eurostat, air passenger transport by main airports (avia_paoa)",
+      "path": "https://ec.europa.eu/eurostat/databrowser/view/avia_paoa/default/table?lang=en"
+    },
+    {
+      "title": "OurAirports, airport names, codes and locations",
+      "path": "https://ourairports.com/data/"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "quarterly",
+    "workflow": ".github/workflows/update.yml",
+    "maxLagDays": 900,
+    "gate": {
+      "minRows": 300,
+      "maxKeyLoss": 60,
+      "resources": {
+        "passengers": {
+          "minRows": 8521,
+          "maxKeyLoss": 20,
+          "dateField": "year"
+        }
+      }
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "path": "data/airports.csv",
+      "name": "airports",
+      "title": "Airports ranked by passengers in the latest year",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "rank",
+            "type": "integer",
+            "description": "Rank by passengers in the latest year.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "airport",
+            "type": "string",
+            "description": "Short name people use.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "full_name",
+            "type": "string",
+            "description": "Full name, from OurAirports.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "place",
+            "type": "string",
+            "description": "Town the airport is in or near."
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country. Basel-Mulhouse is France and Switzerland.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "iata",
+            "type": "string",
+            "description": "Three-letter code used on tickets, where there is one."
+          },
+          {
+            "name": "icao",
+            "type": "string",
+            "description": "Four-letter code used by air traffic control. Eurostat uses it too.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "latitude",
+            "type": "number",
+            "description": "Degrees north."
+          },
+          {
+            "name": "longitude",
+            "type": "number",
+            "description": "Degrees east."
+          },
+          {
+            "name": "passengers_2019",
+            "type": "integer",
+            "description": "Passengers carried: everyone who starts or ends a trip at the airport or changes planes there. In 2019, before the pandemic."
+          },
+          {
+            "name": "latest_year",
+            "type": "year",
+            "description": "The latest year in the data.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "passengers_latest",
+            "type": "integer",
+            "description": "Passengers carried: everyone who starts or ends a trip at the airport or changes planes there. In the latest year.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "change_percent",
+            "type": "number",
+            "description": "Change in passengers from 2019 to the latest year, in percent. Worked out by DataHub."
+          }
+        ],
+        "primaryKey": [
+          "icao"
+        ]
+      }
+    },
+    {
+      "path": "data/passengers.csv",
+      "name": "passengers",
+      "title": "Passengers by airport and year",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "airport",
+            "type": "string",
+            "description": "Short name people use.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "full_name",
+            "type": "string",
+            "description": "Full name, from OurAirports.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "country",
+            "type": "string",
+            "description": "Country. Basel-Mulhouse is France and Switzerland.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "iata",
+            "type": "string",
+            "description": "Three-letter code used on tickets, where there is one."
+          },
+          {
+            "name": "icao",
+            "type": "string",
+            "description": "Four-letter code used by air traffic control. Eurostat uses it too.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Calendar year.",
+            "constraints": {
+              "required": true
+            }
+          },
+          {
+            "name": "passengers",
+            "type": "integer",
+            "description": "Passengers carried: everyone who starts or ends a trip at the airport or changes planes there.",
+            "constraints": {
+              "required": true,
+              "minimum": 0
+            }
+          },
+          {
+            "name": "less_reliable",
+            "type": "string",
+            "description": "yes where Eurostat marks the figure as having low reliability.",
+            "constraints": {
+              "required": true,
+              "enum": [
+                "yes",
+                "no"
+              ]
+            }
+          }
+        ],
+        "primaryKey": [
+          "icao",
+          "year"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "change-since-2019",
+      "title": "Málaga's airport has 36% more passengers than before the pandemic. Helsinki's has almost a quarter fewer",
+      "description": "Change in passengers from 2019 to 2025 at the 30 busiest airports that can be compared. Berlin is left out because its airports were merged in 2020: together they are down 27%. Turkish airports have no 2019 figure here, and UK airports aren't in the data.",
+      "resources": [
+        "airports"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": {
+          "step": 19
+        },
+        "transform": [
+          {
+            "calculate": "toNumber(datum.passengers_latest) / 1e6",
+            "as": "now"
+          },
+          {
+            "calculate": "toNumber(datum.passengers_2019) / 1e6",
+            "as": "then"
+          },
+          {
+            "filter": "datum.then > 0 && datum.icao !== 'EDDB'"
+          },
+          {
+            "window": [
+              {
+                "op": "rank",
+                "as": "r"
+              }
+            ],
+            "sort": [
+              {
+                "field": "now",
+                "order": "descending"
+              }
+            ]
+          },
+          {
+            "filter": "datum.r <= 30"
+          },
+          {
+            "calculate": "100 * (datum.now / datum.then - 1)",
+            "as": "chg"
+          },
+          {
+            "calculate": "(abs(datum.chg) < 0.5 ? '' : datum.chg > 0 ? '+' : '−') + format(abs(datum.chg), '.0f') + '%'",
+            "as": "lab"
+          }
+        ],
+        "encoding": {
+          "y": {
+            "field": "airport",
+            "type": "nominal",
+            "title": null,
+            "sort": {
+              "field": "chg",
+              "op": "max",
+              "order": "descending"
+            },
+            "axis": {
+              "ticks": false,
+              "domain": false,
+              "labelPadding": 6,
+              "labelLimit": 190
+            }
+          },
+          "x": {
+            "field": "chg",
+            "type": "quantitative",
+            "title": "Change in passengers, 2019 to 2025, %",
+            "scale": {
+              "domain": [
+                -32,
+                45
+              ],
+              "nice": false
+            },
+            "axis": {
+              "tickCount": 7
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "bar"
+            },
+            "encoding": {
+              "color": {
+                "condition": [
+                  {
+                    "test": "datum.airport === 'Málaga'",
+                    "value": "#2563eb"
+                  },
+                  {
+                    "test": "datum.airport === 'Helsinki'",
+                    "value": "#d97706"
+                  }
+                ],
+                "value": "#b6bcc6"
+              },
+              "tooltip": [
+                {
+                  "field": "full_name",
+                  "title": "Airport"
+                },
+                {
+                  "field": "then",
+                  "type": "quantitative",
+                  "title": "2019, million passengers",
+                  "format": ".1f"
+                },
+                {
+                  "field": "now",
+                  "type": "quantitative",
+                  "title": "2025, million passengers",
+                  "format": ".1f"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.chg > 0"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 4,
+              "fontSize": 12,
+              "color": "#374151"
+            },
+            "encoding": {
+              "text": {
+                "field": "lab"
+              }
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.chg <= 0"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "align": "right",
+              "dx": -4,
+              "fontSize": 12,
+              "color": "#374151"
+            },
+            "encoding": {
+              "text": {
+                "field": "lab"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "busiest-airports",
+      "title": "Istanbul had 85 million passengers in 2025, more than any airport in the EU",
+      "description": "Millions of passengers in 2025 at the 20 busiest airports in the data. UK airports are not included: London Heathrow had 81 million in 2019, the last year Eurostat has for it.",
+      "resources": [
+        "airports"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": {
+          "step": 22
+        },
+        "transform": [
+          {
+            "calculate": "toNumber(datum.passengers_latest) / 1e6",
+            "as": "now"
+          },
+          {
+            "calculate": "toNumber(datum.rank)",
+            "as": "r"
+          },
+          {
+            "filter": "datum.r <= 20"
+          },
+          {
+            "calculate": "format(datum.now, '.0f')",
+            "as": "lab"
+          }
+        ],
+        "encoding": {
+          "y": {
+            "field": "airport",
+            "type": "nominal",
+            "title": null,
+            "sort": {
+              "field": "now",
+              "op": "max",
+              "order": "descending"
+            },
+            "axis": {
+              "ticks": false,
+              "domain": false,
+              "labelPadding": 6,
+              "labelLimit": 190
+            }
+          },
+          "x": {
+            "field": "now",
+            "type": "quantitative",
+            "title": "Million passengers, 2025",
+            "scale": {
+              "domain": [
+                0,
+                90
+              ],
+              "nice": false
+            },
+            "axis": {
+              "tickCount": 9
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "bar"
+            },
+            "encoding": {
+              "color": {
+                "condition": {
+                  "test": "datum.airport === 'Istanbul'",
+                  "value": "#2563eb"
+                },
+                "value": "#b6bcc6"
+              },
+              "tooltip": [
+                {
+                  "field": "full_name",
+                  "title": "Airport"
+                },
+                {
+                  "field": "country",
+                  "title": "Country"
+                },
+                {
+                  "field": "now",
+                  "type": "quantitative",
+                  "title": "Million passengers",
+                  "format": ".1f"
+                }
+              ]
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 4,
+              "fontSize": 12,
+              "color": "#374151"
+            },
+            "encoding": {
+              "text": {
+                "field": "lab"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}
